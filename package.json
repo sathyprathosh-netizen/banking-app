@@ -1,0 +1,12 @@
+{
+  "name": "my-application",
+  "version": "1.0.0",
+  "description": "Android Project Utilities",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo \"Error: no dev script specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

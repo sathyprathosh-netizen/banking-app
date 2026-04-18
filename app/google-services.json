@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "526627810003",
+    "project_id": "dbbank-50a2d",
+    "storage_bucket": "dbbank-50a2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526627810003:android:563976975b4dfe3f6b0226",
+        "android_client_info": {
+          "package_name": "abc.database.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwjP6K6HbTGSYDFTqbo3y6iKJtcHOFCB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
